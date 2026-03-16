@@ -1,0 +1,11 @@
+Color Temperature 1000
+Sharpness 40
+Brightness -30
+Contrast 40
+Saturation 20
+Grayscale 0
+Shadow 40
+Bloom 40
+Vignette 50
+Film Grain 0
+Color Platte: 5,-2
